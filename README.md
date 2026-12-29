@@ -1,4 +1,4 @@
-Some Code by KevinLeeeee. For Algorithm in this branch.
+Some Code by KevinLeeeee. For Algorithm in this repo.
 
 Algorithms include Dynamic Programming, Divide & Conquer, Greedy Algorithms and Graph Algorithms. Written in C and Python. Mainly in Python right now.
 
